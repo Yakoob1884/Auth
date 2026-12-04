@@ -3,5 +3,10 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [svelte()],
+    plugins: [svelte()],
+    server: {
+        proxy: {
+            '/auth': 'http://localhost:8080'
+        }
+    }
 })

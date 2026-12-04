@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 100px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+nav {
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin-right: 15px;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+}
+
+form {
+  background: white;
+  width: 300px;
+  border-radius: 8px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
